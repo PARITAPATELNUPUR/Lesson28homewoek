@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Try and Catch</title>
+    </head>
+    <body>
+        <h2>Try & Catch Error Handling</h2>
+        <button onclick="makeError()">Click to Create Error</button>
+        <p id="message"></p>
+        <script>
+            function makeError() {
+                try{
+                    let result = undefinedVariable + 10;
+                }
+                catch (error) {
+                    document.getElementById("message").innerHTML = "An error occured: " - error.message;
+                }
+            }
+        </script>
+    </body>
+</html>
